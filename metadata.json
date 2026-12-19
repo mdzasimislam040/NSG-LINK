@@ -1,0 +1,6 @@
+{
+  "name": "NSG LINK",
+  "description": "Complete URL Shortener, Link Monetization & Admin Control Platform — Shorten • Share • Earn. Developed by Zasim YT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
